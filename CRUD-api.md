@@ -35,8 +35,7 @@ Below Json file is used to store the customer details like customer id, customer
 ### Customer.js
 In the below code we used fetchCustomers which servs as a utility function. 
 
-![image](https://user-images.githubusercontent.com/60243183/76137712-fd602780-600d-11ea-
-9fa6-c41afa115c67.png)
+![image](https://user-images.githubusercontent.com/60243183/76137712-fd602780-600d-11ea-9fa6-c41afa115c67.png)
 
 Wrote data into Json.
 Added new customer.
