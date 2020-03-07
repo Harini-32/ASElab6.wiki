@@ -7,13 +7,14 @@ List, Add, Delete and Update commands.
 Output:
 Performs listing up the customers, addition of customers, deletion of customers, updating the details of customers.
 
-Implementation:
+### Implementation:
+
 App.js
 Below code is for the declaration, used require() function to include the modules, We used yargs which helps to build interactive command line tools by parsing arguments and generating an elegant user interface. fs, yargs are for creating a note app to perform CRUD.
 We have declared Id, Name, Email
  
 
-
+![image](https://user-images.githubusercontent.com/60243183/76137690-c7bb3e80-600d-11ea-8960-a72333829a69.png)
 
 
 
@@ -27,6 +28,7 @@ We have declared Id, Name, Email
 In the below code we declared commands for add, list, remove and update.
 We used ---var command = yargs.argv._[0]; ----to read from command line. 
  
+
 In the below code If else function is used to add a new customer and list, read, update and delete  the customers
  
 
